@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="search_city">Введите город</string>
+    <string name="refresh">Обновить</string>
+    <string name="temperature">Температура</string>
+    <string name="humidity">Влажность</string>
+    <string name="wind_speed">Скорость ветра</string>
+    <string name="pressure">Давление</string>
+    <string name="forecast">Прогноз на 7 дней</string>
+    <string name="location_permission_required">Требуется разрешение на доступ к местоположению</string>
+    <string name="internet_error">Нет подключения к интернету</string>
+    <string name="city_not_found">Город не найден</string>
+</resources>
